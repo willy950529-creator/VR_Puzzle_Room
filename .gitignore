@@ -1,0 +1,37 @@
+# Unity generated folders (rebuilt automatically when the project is opened)
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# IDE / OS files
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.user
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# Crash reports / builds
+sysinfo.txt
+*.apk
+*.aab
+*.unitypackage.meta
+crashlytics-build.properties
+*.slnx

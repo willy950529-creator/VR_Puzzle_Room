@@ -10,7 +10,7 @@
   - `DialoguePanel`（SpeakerTag / SpeakerText / DialogueText / NextButton）+ 面板外的 `TalkButton`
   - 逐字打字效果（0.03 秒／字）；打字中按 Next = 直接顯示整句；最後一句按鈕變 **Close**；關閉後出現 **Talk to the Guide**，按下重新開始
   - 按鈕顏色：Normal 白、Highlighted 天藍、Pressed 綠；EventSystem 只留 XR UI Input Module
-- **Part 3 NPC**：Mixamo 角色（Talking 動畫，Humanoid、Loop Time、`NPC_Animator`），站在對話框正後方
+- **Part 3 NPC**：Mixamo 角色 **Remy** + **Talking（General Conversation）** 動畫（FBX Binary、With Skin、30 fps），`Assets/NPC/NPC.fbx`：Rig = Humanoid、Loop Time、貼圖 Extract 到 `Assets/NPC/Textures`、`NPC_Animator` 預設狀態播 Talking；站在對話框正後方、面向玩家
 
 試玩：Play → Tab 切到控制器 → 射線指到按鈕（變藍）→ **滑鼠左鍵**（不是 G）。
 
@@ -23,6 +23,7 @@ PASS Talk to the Guide is hidden while talking
 PASS text types itself
 PASS WelcomeCanvas / DialogueCanvas are world-space with a Tracked Device Graphic Raycaster (ray can click them)
 PASS EventSystem has only the XR UI Input Module
+PASS NPC stands on the floor and plays its animation
 PASS line 1 finished typing
 PASS clicking Next while typing shows the whole line
 PASS last line: button says Close, panel still open
